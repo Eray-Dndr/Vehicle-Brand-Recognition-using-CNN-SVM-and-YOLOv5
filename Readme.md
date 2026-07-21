@@ -328,31 +328,3 @@ Vehicle-Brand-Recognition/
 * PyTorch
 * Scikit-Learn
 * Google Colab
-
----
-
-# 👨‍💻 Authors
-
-**Eray Dündar**
-
-Computer Engineering Student
-
-Biruni University
-
----
-
-**Burak Tuğrul Aşık**
-
-Computer Engineering Student
-
-Biruni University
-
----
-
-# 📄 License
-
-This project is released under the **MIT License**.
-
----
-
-## ⭐ If you found this project useful, consider giving it a star!
